@@ -1,0 +1,20 @@
+meta {
+  name: /api/timezone/hours-diff
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://localhost:8080/api/timezone/hours-diff?zone1=America/New_York&zone2=Asia/Calcutta
+  body: none
+  auth: inherit
+}
+
+params:query {
+  zone1: America/New_York
+  zone2: Asia/Calcutta
+}
+
+settings {
+  encodeUrl: true
+}

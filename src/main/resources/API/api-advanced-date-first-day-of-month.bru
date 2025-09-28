@@ -1,0 +1,31 @@
+meta {
+  name: /api/advanced-date/first-day-of-month
+  type: http
+  seq: 15
+}
+
+get {
+  url: http://localhost:8080/api/advanced-date/is-leap-year?year=2024
+  body: none
+  auth: inherit
+}
+
+params:query {
+  year: 2024
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  [
+    "2025-12-25",
+    "2025-01-01"
+  ]
+  
+}
+
+settings {
+  encodeUrl: true
+}

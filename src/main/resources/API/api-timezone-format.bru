@@ -1,0 +1,21 @@
+meta {
+  name: /api/timezone/format
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8080/api/timezone/format?dateTime=2025-09-27T10:15:30&zone=Asia/Tokyo&pattern=yyyy-MM-dd HH:mm
+  body: none
+  auth: inherit
+}
+
+params:query {
+  dateTime: 2025-09-27T10:15:30
+  zone: Asia/Tokyo
+  pattern: yyyy-MM-dd HH:mm
+}
+
+settings {
+  encodeUrl: true
+}

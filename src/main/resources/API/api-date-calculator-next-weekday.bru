@@ -1,0 +1,20 @@
+meta {
+  name: /api/date-calculator/next-weekday
+  type: http
+  seq: 9
+}
+
+get {
+  url: http://localhost:8080/api/date-calculator/next-weekday?date=2025-09-27&dayOfWeek=MONDAY
+  body: none
+  auth: inherit
+}
+
+params:query {
+  date: 2025-09-27
+  dayOfWeek: MONDAY
+}
+
+settings {
+  encodeUrl: true
+}

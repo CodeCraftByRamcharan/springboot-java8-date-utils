@@ -1,0 +1,31 @@
+meta {
+  name: /api/advanced-date/age
+  type: http
+  seq: 16
+}
+
+get {
+  url: http://localhost:8080/api/advanced-date/age?dob=1995-05-20
+  body: none
+  auth: inherit
+}
+
+params:query {
+  dob: 1995-05-20
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  [
+    "2025-12-25",
+    "2025-01-01"
+  ]
+  
+}
+
+settings {
+  encodeUrl: true
+}

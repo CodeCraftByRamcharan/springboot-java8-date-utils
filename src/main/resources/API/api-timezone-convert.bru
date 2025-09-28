@@ -1,0 +1,21 @@
+meta {
+  name: /api/timezone/convert
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:8080/api/timezone/convert?dateTime=2025-09-27T10:15:30&fromZone=America/New_York&toZone=Asia/Tokyo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  dateTime: 2025-09-27T10:15:30
+  fromZone: America/New_York
+  toZone: Asia/Tokyo
+}
+
+settings {
+  encodeUrl: true
+}
